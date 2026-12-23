@@ -1,0 +1,43 @@
+
+{
+  "name": "Nebula AI",
+  "version": "1.0.0",
+  "description": "Hybrid AI Chatbot with Machine Learning Training and Gemini Teaching",
+  "main": "index.js",
+  "type": "commonjs",
+
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+
+  "dependencies": {
+    "@tensorflow/tfjs-node": "^4.22.0",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "natural": "^8.0.1"
+  },
+
+  "devDependencies": {},
+
+  "keywords": [
+    "artificial-intelligence",
+    "machine-learning",
+    "nodejs",
+    "tensorflow",
+    "chatbot",
+    "gemini-ai",
+    "nlp",
+    "ai-training",
+    "ai-teaching"
+  ],
+
+  "license": "MIT"
+}
