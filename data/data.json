@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "users": {
+    "user001": {
+      "name": "Unknown",
+      "fakeID": 1,
+      "createdAt": "2026-12-23T05:26:37.406Z",
+      "stats": {
+        "totalMessages": 2,
+        "totalKnowledge": 0
+      },
+      "memory": {
+        "conversations": [
+          {
+            "id": "1798004381882",
+            "user": "Hello",
+            "ai": "Hello! How can I help you today?",
+            "timestamp": "2026-12-23T05:39:41.882Z"
+          },
+          {
+            "id": "1798004396497",
+            "user": "Kamu siapa",
+            "ai": "Halo! Saya adalah sebuah model kecerdasan buatan (AI) yang dikembangkan oleh Google. Saya dirancang untuk membantu menjawab pertanyaan, membuat teks, menerjemahkan bahasa, merangkum informasi, dan membantu Anda menyelesaikan berbagai tugas berbasis teks. \n\nAda yang bisa saya bantu hari ini?",
+            "timestamp": "2026-12-23T05:39:56.497Z"
+          }
+        ],
+        "knowledge": []
+      }
+    }
+  },
+  "knowledge": [
+    {
+      "id": "1798004381881",
+      "question": "Hello",
+      "answer": "Hello! How can I help you today?",
+      "source": "gemini",
+      "learnedAt": "2026-12-23T05:39:41.881Z"
+    },
+    {
+      "id": "1798004396496",
+      "question": "Kamu siapa",
+      "answer": "Halo! Saya adalah sebuah model kecerdasan buatan (AI) yang dikembangkan oleh Google. Saya dirancang untuk membantu menjawab pertanyaan, membuat teks, menerjemahkan bahasa, merangkum informasi, dan membantu Anda menyelesaikan berbagai tugas berbasis teks. \n\nAda yang bisa saya bantu hari ini?",
+      "source": "gemini",
+      "learnedAt": "2026-12-23T05:39:56.496Z"
+    }
+  ],
+  "metadata": {
+    "totalUsers": 1,
+    "totalConversations": 0,
+    "totalKnowledge": 2,
+    "createdAt": "2026-12-23T05:26:37.406Z",
+    "updatedAt": "2026-12-23T05:39:56.497Z"
+  }
+}
